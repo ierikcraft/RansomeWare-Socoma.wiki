@@ -1,0 +1,1 @@
+We removed the 1.0 because didn't met our new copyright policy.
