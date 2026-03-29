@@ -1,0 +1,1 @@
+This is Socoma Malware Wiki, here you can see all the new modifications for of the malware
